@@ -24,6 +24,7 @@ bcdedit /set vsmlaunchtype off
 
 Check if windows hello pin is off. If not make sure to sign in with your Microsoft account
 
+Run in powershell:
 
 ```
 # Delete VBS and Device Guard registry flags
